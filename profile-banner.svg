@@ -1,0 +1,47 @@
+<svg width="1200" height="330" viewBox="0 0 1200 330" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="330" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0A1020"/>
+      <stop offset="0.58" stop-color="#101B33"/>
+      <stop offset="1" stop-color="#172B3C"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="110" y1="75" x2="1080" y2="280" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#74F0C2"/>
+      <stop offset="0.52" stop-color="#66B8FF"/>
+      <stop offset="1" stop-color="#B5A0FF"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" stroke="#A9C5E8" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(945 92) rotate(130) scale(370 450)">
+      <stop stop-color="#60C8DD" stop-opacity="0.19"/>
+      <stop offset="1" stop-color="#60C8DD" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="330" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="330" rx="22" fill="url(#grid)"/>
+  <rect width="1200" height="330" rx="22" fill="url(#glow)"/>
+  <path d="M785 0V330M821 0V330M857 0V330M893 0V330M929 0V330M965 0V330M1001 0V330M1037 0V330M1073 0V330M1109 0V330M1145 0V330" stroke="#A9C5E8" stroke-opacity="0.07"/>
+  <path d="M760 65H900L936 101H1110M810 185H915L950 150H1135M850 260H1000L1030 230H1180" stroke="url(#accent)" stroke-opacity="0.55" stroke-width="1.5"/>
+  <circle cx="900" cy="65" r="4" fill="#74F0C2"/>
+  <circle cx="1110" cy="101" r="4" fill="#66B8FF"/>
+  <circle cx="810" cy="185" r="4" fill="#74F0C2"/>
+  <circle cx="1135" cy="150" r="4" fill="#B5A0FF"/>
+  <circle cx="850" cy="260" r="4" fill="#74F0C2"/>
+  <circle cx="1180" cy="230" r="4" fill="#B5A0FF"/>
+  <rect x="72" y="64" width="8" height="202" rx="4" fill="url(#accent)"/>
+  <text x="108" y="98" fill="#8FA9C5" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="4">ENGINEERING · SOFTWARE · DELIVERY</text>
+  <text x="108" y="164" fill="#F3F7FC" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="700" letter-spacing="-1.5">Build with purpose.</text>
+  <text x="108" y="218" fill="#F3F7FC" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="700" letter-spacing="-1.5">Deliver with confidence.</text>
+  <text x="110" y="270" fill="#A9BED6" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="1.2">JAVA  /  ANGULAR  /  CLOUD  /  DEVOPS</text>
+  <g transform="translate(962 112)">
+    <rect x="0" y="0" width="148" height="116" rx="13" fill="#0B1424" fill-opacity="0.72" stroke="#83BBDD" stroke-opacity="0.35"/>
+    <path d="M23 31L42 47L23 63M58 63H83" stroke="url(#accent)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="105" cy="31" r="7" fill="#74F0C2" fill-opacity="0.9"/>
+    <circle cx="105" cy="58" r="7" fill="#66B8FF" fill-opacity="0.9"/>
+    <circle cx="105" cy="85" r="7" fill="#B5A0FF" fill-opacity="0.9"/>
+    <path d="M105 38V51M105 65V78" stroke="#9CB6D5" stroke-opacity="0.65" stroke-width="1.5"/>
+    <text x="23" y="95" fill="#8FA9C5" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" letter-spacing="2">SYSTEM THINKING</text>
+  </g>
+  <rect x="1" y="1" width="1198" height="328" rx="21" stroke="#91B6D8" stroke-opacity="0.18" stroke-width="2"/>
+</svg>
